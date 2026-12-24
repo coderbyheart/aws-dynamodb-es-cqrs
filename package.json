@@ -85,7 +85,7 @@
     "@coderbyheart/oxlint-config": "1.0.1",
     "@commitlint/config-conventional": "21.3.0",
     "@swc/core": "1.16.32",
-    "@types/aws-lambda": "8.10.165",
+    "@types/aws-lambda": "8.10.166",
     "@types/node": "26.6.12",
     "commitlint": "21.3.0",
     "husky": "9.1.7",
